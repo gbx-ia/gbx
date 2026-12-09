@@ -4,14 +4,14 @@
 [agent]
 name = "Cachorro"
 
-# Modelo por defecto: Groq (gratis, necesita GROQ_API_KEY en .env).
+# Modelo por defecto: Google Gemini (gratis, necesita GEMINI_API_KEY en .env).
 # Otras opciones disponibles, solo cambia esta linea:
 #
 #   model = "anthropic:claude-sonnet-4-5"      # pago, necesita ANTHROPIC_API_KEY
-#   model = "google-gla:gemini-2.0-flash"      # gratis, necesita GEMINI_API_KEY
+#   model = "groq:llama-3.3-70b-versatile"     # gratis, necesita GROQ_API_KEY
 #   model = "ollama:qwen2.5-coder:7b"          # gratis y local, necesita Ollama instalado
 #
-model = "groq:llama-3.3-70b-versatile"
+model = "google-gla:gemini-2.0-flash"
 
 # Cuantos mensajes de historial se mandan como contexto en cada turno.
 max_history_messages = 40
